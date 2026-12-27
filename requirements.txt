@@ -1,0 +1,4 @@
+yt-dlp[default]
+ffpyplayer==4.5.4
+audioop-lts; python_version >= "3.13"
+requests>=2.32.3
